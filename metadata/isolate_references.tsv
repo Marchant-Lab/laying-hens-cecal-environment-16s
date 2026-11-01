@@ -1,0 +1,18 @@
+accession	species	strain	role
+NR_074910	Salmonella enterica	LT2	ingroup
+NR_074888	Salmonella bongori	NCTC 12419T	ingroup
+NR_024570	Escherichia coli	U 5/41T	ingroup
+NR_074902	Escherichia fergusonii	ATCC 35469T	ingroup
+NR_025569	Escherichia albertii	Albert 19982T	ingroup
+NR_026331	Shigella flexneri	ATCC 29903T	ingroup
+NR_104826	Shigella sonnei	CECT 4887T	ingroup
+NR_028894	Citrobacter freundii	ATCC 8090T	ingroup
+NR_117686	Klebsiella pneumoniae	DSM 30104T	ingroup
+NR_102794	Enterobacter cloacae	ATCC 13047T	ingroup
+NR_115137	Pasteurella multocida	NCTC 10322T	outgroup
+NR_114448	Mannheimia haemolytica	NCTC 9380T	outgroup
+NR_118759	Actinobacillus capsulatus	CCUG 12396T	outgroup
+NR_118752	Gallibacterium anatis	DSM 16844T	outgroup
+NR_118753	Avibacterium paragallinarum	NCTC 11296T	outgroup
+NR_115878	Proteus vulgaris	ATCC 29905T	identification_only
+NR_114419	Proteus mirabilis	ATCC 29906T	identification_only

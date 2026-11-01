@@ -1,0 +1,10 @@
+isolate	ab1_forward	pcr_species	source	in_tree
+A14	14F.ab1	Salmonella	NA	yes
+A15	15F.ab1	NA	NA	no
+A16	16.F.ab1	Salmonella	NA	yes
+A17	17F.ab1	Salmonella	NA	yes
+A18	18F.ab1	Escherichia coli	cloacal swab	yes
+A19	19F.ab1	Escherichia coli	litter	yes
+A20	20F.ab1	Escherichia coli	drinker surface	yes
+A21	21F.ab1	Escherichia coli	cecal content	yes
+A22	22F.ab1	Escherichia coli	cecal content	yes
