@@ -1,0 +1,13 @@
+{
+  "title": "Analysis code for: Age-related changes in cecal bacterial communities from rearing to peak lay and their association with farm environmental bacteria, Salmonella and Escherichia coli in laying hens",
+  "upload_type": "software",
+  "description": "Scripts for the 16S rRNA gene amplicon analysis (cutadapt, DADA2 with SILVA 138.2, phylogeny, alpha and beta diversity, differential abundance with MaAsLin 3, ANCOM-BC2 and ALDEx2, shared ASVs between cecal and environmental samples) and the 16S rRNA phylogeny of bacterial isolates. Raw reads: NCBI BioProject PRJNA1260945. Isolate sequences: GenBank QB405522-QB405530.",
+  "creators": [
+    {"name": "Mantilla, Marcela", "affiliation": "Universidad Autónoma de Bucaramanga"},
+    {"name": "Torres, Rodrigo", "affiliation": "Universidad Industrial de Santander"},
+    {"name": "Ortiz, Claudia", "affiliation": "Universidad Industrial de Santander"},
+    {"name": "Marchant, Sergio", "affiliation": "Universidad Industrial de Santander"}
+  ],
+  "license": "MIT",
+  "keywords": ["16S rRNA", "laying hens", "cecal microbiota", "poultry farm environment", "DADA2"]
+}
